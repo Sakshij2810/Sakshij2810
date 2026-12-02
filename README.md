@@ -1,6 +1,6 @@
 ### Hi there! 👋
 
-I'm [**Sakshi Jadhav**](https://sakshi-portfolio-theta-two.vercel.app/), a Full Stack Developer with 2.5+ years of experience building web applications, enterprise solutions, and scalable software systems.
+I'm [**Sakshi Jadhav**](https://sakshi-portfolio-theta-two.vercel.app/), a Full Stack Developer with 3+ years of experience building web applications, enterprise solutions, and scalable software systems.
 
 Previously, I worked full-time at [**Addcomposites Oy**](https://www.addcomposites.com/) and collaborated with [**EdgeNRoots**](https://www.edgenroots.com/), [**Wisteria Jewels**](https://www.linkedin.com/company/wisteria-jewels/home/), [**GMish**](https://www.linkedin.com/company/gmish/about/), [**Assist Design**](https://www.linkedin.com/company/assist-design-automation-private-limited/home/). My experience spans frontend architecture, backend development, API integrations, database-driven applications, and real-time communication systems.
 
